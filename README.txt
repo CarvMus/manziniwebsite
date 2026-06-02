@@ -1,0 +1,1 @@
+Open index.html in your browser. Edit the phone number and any wording as needed. This is a static site (no server).

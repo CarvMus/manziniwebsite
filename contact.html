@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Referrals | Emanzini</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <div class="left">
+      <span class="pill">☎ <span><strong>Phone:</strong> <em>Add number</em></span></span>
+      <span class="pill">✉ <span><strong>Email:</strong> <a href="mailto:info@emanzini.co.uk">info@emanzini.co.uk</a></span></span>
+    </div>
+    <div class="actions">
+      <a class="btn" href="contact.html">Make a referral</a>
+      <a class="btn" href="contact.html">Professional enquiries</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="nav" role="navigation" aria-label="Primary">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true"></span>
+      <span>
+        <b>Emanzini Assessments &amp; Consultancy Ltd</b>
+        <small>Mother &amp; Baby Assessment Unit</small>
+      </span>
+    </a>
+
+    <nav class="navlinks">
+      <a href="index.html" >Home</a>
+      <a href="assessments.html" >Assessments</a>
+      <a href="about.html" >About</a>
+      <a href="contact.html" class="btn primary">Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="pageHeader">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+  <h1>Contact & Referrals</h1>
+</div>
+<main>
+  <section>
+    <div class="split">
+      <div class="card">
+        <h3>Get in touch</h3>
+        <p><strong>Email:</strong> <a href="mailto:info@emanzini.co.uk">info@emanzini.co.uk</a></p>
+        <p><strong>Phone:</strong> <em>Add number</em></p>
+        <p><strong>Coverage:</strong> UK‑wide (Local Authorities & Courts)</p>
+      </div>
+      <div class="card">
+        <h3>Referral / enquiry form</h3>
+        <form onsubmit="return mailtoSubmit(event)">
+          <input required name="name" placeholder="Your name" />
+          <input required type="email" name="email" placeholder="Your email" />
+          <input name="organisation" placeholder="Organisation (optional)" />
+          <textarea required name="message" placeholder="How can we help? (Please do not include sensitive personal data in this demo form.)"></textarea>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+        <p style="margin:12px 0 0;color:var(--muted);font-size:13px;">This demo form opens your email client. For a fully secure form, it should submit to a server endpoint.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+<footer>
+  <div class="wrap">
+    <div class="footerGrid">
+      <div>
+        <b style="font-size:16px;">Emanzini Assessments &amp; Consultancy Ltd</b>
+        <div class="fine">Specialist residential Mother &amp; Baby Assessment Unit</div>
+      </div>
+      <div>
+        <b>Quick links</b>
+        <div class="fine" style="display:grid;gap:6px;">
+          <a href="assessments.html">Assessments</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <b>Contact</b>
+        <div class="fine" style="display:grid;gap:6px;">
+          <span>Email: <a href="mailto:info@emanzini.co.uk">info@emanzini.co.uk</a></span>
+          <span>Phone: <em>Add number</em></span>
+        </div>
+      </div>
+    </div>
+    <div class="fine">© <span id="year"></span> Emanzini Assessments &amp; Consultancy Ltd. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
